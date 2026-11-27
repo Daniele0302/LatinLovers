@@ -1,0 +1,11 @@
+# This .gitignore tells Git which files and folders to ignore.
+# Secrets: never on GitHub
+Secrets.swift
+GoogleService-Info.plist
+
+# Xcode and Mac files we don't need
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
