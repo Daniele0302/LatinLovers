@@ -43,6 +43,6 @@ Click the picture to watch the 60-second demo on YouTube: https://youtu.be/_9ZCC
 ## Contact
 
 Daniele Malerba
-- LinkedIn: PASTE-LINKEDIN-LINK-HERE
+- LinkedIn: [daniele-malerba](https://www.linkedin.com/in/daniele-malerba-996509227/)
 - GitHub: [daniele0302](https://github.com/daniele0302)
 - Website: [daniele0302.github.io/radio-latinlovers](https://daniele0302.github.io/radio-latinlovers/)
