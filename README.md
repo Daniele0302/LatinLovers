@@ -8,7 +8,9 @@ Built by Daniele Malerba for BZAN2165 *AI-based iOS Development for All* at Bost
 
 ## Demo video
 
-[![Watch the demo](PASTE-THUMBNAIL-IMAGE-LINK-HERE)](PASTE-YOUTUBE-LINK-HERE)
+[![Watch the 60-second demo](https://img.youtube.com/vi/_9ZCCPBBy9E/hqdefault.jpg)](https://youtu.be/_9ZCCPBBy9E)
+
+Click the picture to watch the 60-second demo on YouTube: https://youtu.be/_9ZCCPBBy9E
 
 ## Screenshots
 
